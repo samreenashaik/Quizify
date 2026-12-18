@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="490" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17133B"/>
+      <stop offset="1" stop-color="#30227A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#08051F" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="490" rx="28" fill="url(#background)"/>
+  <circle cx="1090" cy="48" r="130" fill="#8B5CF6" opacity=".12"/>
+  <circle cx="90" cy="470" r="160" fill="#6366F1" opacity=".12"/>
+  <text x="64" y="66" fill="#C4B5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">QUIZIFY · SYSTEM OVERVIEW</text>
+  <text x="64" y="112" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="32" font-weight="700">A simple stack. More engaging quizzes.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="166" width="286" height="218" rx="20" fill="#FFFFFF"/>
+    <rect x="380" y="166" width="286" height="218" rx="20" fill="#FFFFFF"/>
+    <rect x="696" y="166" width="208" height="218" rx="20" fill="#FFFFFF"/>
+    <rect x="934" y="166" width="202" height="218" rx="20" fill="#FFFFFF"/>
+  </g>
+
+  <rect x="88" y="190" width="46" height="46" rx="14" fill="#EEEAFE"/>
+  <text x="101" y="221" fill="#6D4AE8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="800">Q</text>
+  <text x="88" y="276" fill="#201A44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">React + Vite</text>
+  <text x="88" y="308" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Student-facing web app</text>
+  <text x="88" y="337" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Subjects · quizzes · history</text>
+
+  <rect x="404" y="190" width="46" height="46" rx="14" fill="#E9E7FF"/>
+  <path d="M418 202h18v23h-18zM414 207h4M436 207h4M414 220h4M436 220h4" stroke="#5544C8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="404" y="276" fill="#201A44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Node + Express</text>
+  <text x="404" y="308" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">REST API · JWT auth</text>
+  <text x="404" y="337" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Quiz and result endpoints</text>
+
+  <rect x="720" y="190" width="46" height="46" rx="14" fill="#E4F7F1"/>
+  <ellipse cx="743" cy="202" rx="11" ry="5" stroke="#16866B" stroke-width="2.5"/>
+  <path d="M732 202v18c0 3 5 5 11 5s11-2 11-5v-18M732 211c0 3 5 5 11 5s11-2 11-5" stroke="#16866B" stroke-width="2.5"/>
+  <text x="720" y="276" fill="#201A44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">MongoDB</text>
+  <text x="720" y="308" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Mongoose models</text>
+  <text x="720" y="337" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Users · quizzes · attempts</text>
+
+  <rect x="958" y="190" width="46" height="46" rx="14" fill="#FFF2DE"/>
+  <path d="M970 203h7l5-5v20l-5-5h-7zM987 203l7 10M994 203l-7 10" stroke="#D27A18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="958" y="276" fill="#201A44" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">Socket.IO</text>
+  <text x="958" y="308" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">PIN-based live games</text>
+  <text x="958" y="337" fill="#66627D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Timers · live scores</text>
+
+  <path d="M352 275h20M668 275h20M906 275h20" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round"/>
+  <path d="m365 267 8 8-8 8M681 267l8 8-8 8M919 267l8 8-8 8" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="436" fill="#C4B5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Express waits for a successful database connection before accepting requests.</text>
+</svg>
