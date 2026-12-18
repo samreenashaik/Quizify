@@ -1,0 +1,5 @@
+mkdir Quizify
+cd Quizify
+
+mkdir frontend
+mkdir backend
