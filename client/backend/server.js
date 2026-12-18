@@ -3,10 +3,12 @@ const cors = require("cors");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const http = require("http");
+const path = require("path");
 const { Server } = require("socket.io");
-require("dotenv").config();
+require("dotenv").config({ path: path.join(__dirname, ".env") });
 
-const { connectDatabase, User, Quiz, QuizAttempt } = require("./database");
+const connectDB = require("../../config/db");
+const { User, Quiz, QuizAttempt } = require("./database");
 
 const app = express();
 const httpServer = http.createServer(app);
@@ -553,7 +555,7 @@ io.on("connection", socket => {
 async function startServer() {
   try {
     if (!JWT_SECRET) throw new Error("Set JWT_SECRET in client/backend/.env before starting the server");
-    await connectDatabase();
+    await connectDB();
     httpServer.listen(PORT, () => {
       console.log(`Quizify Backend running on http://localhost:${PORT}`);
     });

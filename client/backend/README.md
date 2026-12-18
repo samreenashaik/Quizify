@@ -3,9 +3,11 @@
 ## Run locally
 
 1. Install and start MongoDB locally, or use a MongoDB Atlas connection string.
-2. Copy `.env.example` to `.env` and set `MONGODB_URI` and a private `JWT_SECRET`.
+2. If `.env` does not already exist, copy `.env.example` to `.env`; set `MONGODB_URI` and a private `JWT_SECRET` there.
 3. Run `npm install`, then `npm start`.
 4. The API listens on `http://localhost:5000`. The existing frontend uses this URL.
+
+The server loads `.env` from this backend folder and starts listening only after MongoDB connects. Database connection logic is in `../../config/db.js`; schemas remain in `database.js`.
 
 The default signup role is `student`. A signup request can include `"role": "host"` to create a quiz host. To create the initial admin, set `ADMIN_EMAIL` and register that email with `"role": "admin"`. Other users cannot self-assign the admin role.
 

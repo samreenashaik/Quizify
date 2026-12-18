@@ -39,14 +39,7 @@ const User = mongoose.models.User || mongoose.model("User", userSchema);
 const Quiz = mongoose.models.Quiz || mongoose.model("Quiz", quizSchema);
 const QuizAttempt = mongoose.models.QuizAttempt || mongoose.model("QuizAttempt", attemptSchema);
 
-async function connectDatabase() {
-  const uri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/quizify";
-  await mongoose.connect(uri);
-  console.log("Quizify MongoDB Connected!");
-}
-
 module.exports = {
-  connectDatabase,
   User,
   Quiz,
   QuizAttempt
